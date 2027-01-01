@@ -1,13 +1,13 @@
 {
-  "_Tabs-C8YueK4t.js": {
-    "file": "assets/Tabs-C8YueK4t.js",
+  "_Tabs-BrqVJ9RL.js": {
+    "file": "assets/Tabs-BrqVJ9RL.js",
     "name": "Tabs",
     "imports": [
       "resources/js/app.ts"
     ]
   },
   "resources/js/app.ts": {
-    "file": "assets/app-BTs1vMvb.js",
+    "file": "assets/app-C_XB-dyl.js",
     "name": "app",
     "src": "resources/js/app.ts",
     "isEntry": true,
@@ -22,11 +22,11 @@
       "resources/js/pages/Welcome.vue"
     ],
     "css": [
-      "assets/app-BhqY4rOJ.css"
+      "assets/app-BkRkZ4Wo.css"
     ]
   },
   "resources/js/pages/Auth/ApprovalPending.vue": {
-    "file": "assets/ApprovalPending-C5rof4F-.js",
+    "file": "assets/ApprovalPending-BrXCuQu-.js",
     "name": "ApprovalPending",
     "src": "resources/js/pages/Auth/ApprovalPending.vue",
     "isDynamicEntry": true,
@@ -35,7 +35,7 @@
     ]
   },
   "resources/js/pages/Auth/ForgotPassword.vue": {
-    "file": "assets/ForgotPassword-B1MNKrUT.js",
+    "file": "assets/ForgotPassword-D54FMoqj.js",
     "name": "ForgotPassword",
     "src": "resources/js/pages/Auth/ForgotPassword.vue",
     "isDynamicEntry": true,
@@ -44,7 +44,7 @@
     ]
   },
   "resources/js/pages/Auth/Login.vue": {
-    "file": "assets/Login-B-FJ-4nP.js",
+    "file": "assets/Login-BXtoe7Dn.js",
     "name": "Login",
     "src": "resources/js/pages/Auth/Login.vue",
     "isDynamicEntry": true,
@@ -53,7 +53,7 @@
     ]
   },
   "resources/js/pages/Auth/Register.vue": {
-    "file": "assets/Register-24jtNtWs.js",
+    "file": "assets/Register-D4rVTuex.js",
     "name": "Register",
     "src": "resources/js/pages/Auth/Register.vue",
     "isDynamicEntry": true,
@@ -62,7 +62,7 @@
     ]
   },
   "resources/js/pages/Auth/ResetPassword.vue": {
-    "file": "assets/ResetPassword-Dcpi0pjC.js",
+    "file": "assets/ResetPassword-CvuCSVxj.js",
     "name": "ResetPassword",
     "src": "resources/js/pages/Auth/ResetPassword.vue",
     "isDynamicEntry": true,
@@ -71,33 +71,33 @@
     ]
   },
   "resources/js/pages/Game.vue": {
-    "file": "assets/Game-D8ra5R-r.js",
+    "file": "assets/Game-BfFRHT4E.js",
     "name": "Game",
     "src": "resources/js/pages/Game.vue",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.ts",
-      "_Tabs-C8YueK4t.js"
+      "_Tabs-BrqVJ9RL.js"
     ],
     "css": [
       "assets/Game-BDMfBZD4.css"
     ]
   },
   "resources/js/pages/Stats.vue": {
-    "file": "assets/Stats-erDp0cFH.js",
+    "file": "assets/Stats-DyP12k0S.js",
     "name": "Stats",
     "src": "resources/js/pages/Stats.vue",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.ts",
-      "_Tabs-C8YueK4t.js"
+      "_Tabs-BrqVJ9RL.js"
     ],
     "css": [
       "assets/Stats-DrTWcaHP.css"
     ]
   },
   "resources/js/pages/Welcome.vue": {
-    "file": "assets/Welcome-D1PDnt5v.js",
+    "file": "assets/Welcome-DAKmdANF.js",
     "name": "Welcome",
     "src": "resources/js/pages/Welcome.vue",
     "isDynamicEntry": true,
